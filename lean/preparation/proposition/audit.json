@@ -1,0 +1,37 @@
+{
+  "clauses": [
+    {
+      "boundary_cases": "The inclusive cases g=3 and g=6 are retained. The identity has diagonal one and is in the cut polytope. At coefficient two thirds the lower inclusion attains the upper bound. No claim is made at g=2 or g>=7.",
+      "clause": "claim-1",
+      "conclusion": "The contracted matrix is one third of the identity plus two thirds of X and must have a full cut convex-combination certificate; the statement is not limited to Gram rank three.",
+      "definitions": "cut represents a finite convex combination of sign outer products with nonnegative weights summing to one. PosSemidef over R includes symmetry. corr of planar unit vectors gives exactly the rank-at-most-two correlation matrices.",
+      "dependencies": "Full elliptope containment: finite-dimensional real inner products, finite sign maxima and finite convex combinations are interpreted as defined in the source. The source invokes the complete cut facet description in Theorem3.4(b), the rank-two obstruction in Proposition3.7 and the radius monotonicities.",
+      "hypotheses": "The lower containment uses all positive semidefinite unit-diagonal matrices, with no rank restriction. The upper statement needs only the planar subclass. Both statements use the same inclusive setting range and coefficient interval.",
+      "nonvacuity": "Uniform sign weights realize the identity. Three planar unit vectors forming a signed equilateral triangle give the upper obstruction: the associated three-coordinate cut inequality forces the coefficient to be at most two thirds.",
+      "quantifiers": "Every real positive semidefinite unit-diagonal g by g matrix is covered for every integer g from three through six, including the source g=6 case.",
+      "scope_and_credit": "Lemma5.2 on PDF page17 proves the full containment using Theorem3.4(b), then uses the rank-two obstruction and monotonicities of Section3. These two quantified clauses together recover all three source contraction factors.",
+      "verdict": "matches"
+    },
+    {
+      "boundary_cases": "The inclusive cases g=3 and g=6 are retained. The identity has diagonal one and is in the cut polytope. At coefficient two thirds the lower inclusion attains the upper bound. No claim is made at g=2 or g>=7.",
+      "clause": "claim-2",
+      "conclusion": "Rank-two matrices embed into the rank-three and full elliptopes. The lower full inclusion and strongest subclass upper obstruction prove that all three optimal factors equal two thirds.",
+      "definitions": "cut represents a finite convex combination of sign outer products with nonnegative weights summing to one. PosSemidef over R includes symmetry. corr of planar unit vectors gives exactly the rank-at-most-two correlation matrices.",
+      "dependencies": "Optimality of all three contraction factors: finite-dimensional real inner products, finite sign maxima and finite convex combinations are interpreted as defined in the source. The source invokes the complete cut facet description in Theorem3.4(b), the rank-two obstruction in Proposition3.7 and the radius monotonicities.",
+      "hypotheses": "The lower containment uses all positive semidefinite unit-diagonal matrices, with no rank restriction. The upper statement needs only the planar subclass. Both statements use the same inclusive setting range and coefficient interval.",
+      "nonvacuity": "Uniform sign weights realize the identity. Three planar unit vectors forming a signed equilateral triangle give the upper obstruction: the associated three-coordinate cut inequality forces the coefficient to be at most two thirds.",
+      "quantifiers": "Every coefficient valid universally on planar unit Gram matrices is at most two thirds. Together with the full lower containment this quantifies enough to fix the rank-two, rank-three and unrestricted factors.",
+      "scope_and_credit": "Lemma5.2 on PDF page17 proves the full containment using Theorem3.4(b), then uses the rank-two obstruction and monotonicities of Section3. These two quantified clauses together recover all three source contraction factors.",
+      "verdict": "matches"
+    }
+  ],
+  "disposition": "supported",
+  "omitted_source_clauses": [],
+  "proposal_digest": "1512e51a4289942e9ae61f46f3f51417e6d8019344ac3ed7fbbda0ae38eee831",
+  "repository": "lean4human/L4H-20261227-143117-4AD0-SharpElliptopeContractionIntoTheCutPolytopeThroughSix",
+  "reviewer_operation": "site-review-I7EYGreGDolpo6TTJF39z5lUowjDzMhGpF6CZxk6b-Q",
+  "schema": "mathesis.paper-target-audit.v1",
+  "source_completeness_argument": "The target does not merely show one example or a rank-three lower bound. Its first conjunct supplies containment for every full elliptope matrix throughout the setting range. The second bounds every universally admissible coefficient already on the smallest rank-two subclass. Inclusion of the rank-two and rank-three subclasses then yields the three exact factors stated in the source.",
+  "source_digest": "06e1e63496f984c1afb9b0972f56466705bd06961ade02035a0264f82fc440e0",
+  "target_id": "proposition"
+}

@@ -12,19 +12,6 @@
   "targets": {
     "proposition": {
       "kind": "written-result",
-      "state": "preparing",
-      "target_digest": "44dce63a08bf1fff0e0acd0bc3d9639fa64faa568b0ab7aa1c2608598037a1e6",
-      "source": {
-        "revision": "a6c0427fc2fd4c14ee1ae2f82beece0abf69b1f9",
-        "path": "README.md",
-        "sha256": "06e1e63496f984c1afb9b0972f56466705bd06961ade02035a0264f82fc440e0",
-        "authors": [
-          "Ion Nechita",
-          "Monique Laurent"
-        ],
-        "locator": "Section 5, Lemma 5.2, cut contraction and optimal factors, page 17",
-        "prior_credit": "Ion Nechita and Monique Laurent, December 2026 preprint on the most incompatible dichotomic qubit measurements, arXiv version one."
-      },
       "reading": {
         "en": {
           "statement": "For $3\\le g\\le 6$, $(I+2X)/3$ belongs to the cut polytope for every $X$ in the elliptope of size $g$. Any universal contraction coefficient towards $X$ on the rank-two restriction is at most $2/3$.",
@@ -36,7 +23,44 @@
           "title": "至六设置的椭圆体至割多面体最优收缩",
           "value": "给出两个凸体间的最优包含系数，并为六设置的上界提供可检验的证书。"
         }
-      }
+      },
+      "review": {
+        "boundary_cases": "The endpoints three and six are included. A coplanar triple from Proposition 3.7 obstructs every larger coefficient, and extending it with more planar unit vectors gives an obstruction at each subsequent size.",
+        "correspondence": {
+          "conclusion": "For $3\\le g\\le 6$, $(I+2X)/3$ belongs to the cut polytope for every $X$ in the elliptope of size $g$. Any universal contraction coefficient towards $X$ on the rank-two restriction is at most $2/3$.",
+          "correspondence": "This proves a sharp containment of two convex bodies and supplies the certificate used in the analysis of the six settings.",
+          "definitions": "For $g$ settings, the elliptope consists of real positive semidefinite $g\\times g$ matrices with unit diagonal. The cut polytope is the convex hull of the sign outer products. The rank-two restriction is the Gram matrices of $g$ unit vectors in $\\mathbb R^2$.",
+          "hypotheses": "For $g$ settings, the elliptope consists of real positive semidefinite $g\\times g$ matrices with unit diagonal. The cut polytope is the convex hull of the sign outer products. The rank-two restriction is the Gram matrices of $g$ unit vectors in $\\mathbb R^2$.",
+          "reviewer": "site-review-I7EYGreGDolpo6TTJF39z5lUowjDzMhGpF6CZxk6b-Q",
+          "scope": "Section 5, Lemma 5.2, cut contraction and optimal factors, page 17",
+          "source_statement": "For $3\\le g\\le 6$, $(I+2X)/3$ belongs to the cut polytope for every $X$ in the elliptope of size $g$. Any universal contraction coefficient towards $X$ on the rank-two restriction is at most $2/3$."
+        },
+        "dependencies": "The proof uses the complete cut-polytope facet list in Theorem 3.4 and the planar obstruction in Proposition 3.7.",
+        "domains": "For $g$ settings, the elliptope consists of real positive semidefinite $g\\times g$ matrices with unit diagonal. The cut polytope is the convex hull of the sign outer products. The rank-two restriction is the Gram matrices of $g$ unit vectors in $\\mathbb R^2$.",
+        "evidence": {
+          "audit_sha256": "a54075219c21d9c2f76a27a4ad573f786bb47b6273df34024ca13fb22bd95a70",
+          "owner_pull_request": 1,
+          "proposal_sha256": "1512e51a4289942e9ae61f46f3f51417e6d8019344ac3ed7fbbda0ae38eee831"
+        },
+        "nonvacuity": "The endpoints three and six are included. A coplanar triple from Proposition 3.7 obstructs every larger coefficient, and extending it with more planar unit vectors gives an obstruction at each subsequent size.",
+        "preparer": "site-publication-a6c0427fc2fd4c14ee1ae2f82beece0abf69b1f9",
+        "reviewer": "site-review-I7EYGreGDolpo6TTJF39z5lUowjDzMhGpF6CZxk6b-Q",
+        "source_sha256": "06e1e63496f984c1afb9b0972f56466705bd06961ade02035a0264f82fc440e0",
+        "target_digest": "44dce63a08bf1fff0e0acd0bc3d9639fa64faa568b0ab7aa1c2608598037a1e6"
+      },
+      "source": {
+        "authors": [
+          "Ion Nechita",
+          "Monique Laurent"
+        ],
+        "locator": "Section 5, Lemma 5.2, cut contraction and optimal factors, page 17",
+        "path": "README.md",
+        "prior_credit": "Ion Nechita and Monique Laurent, December 2026 preprint on the most incompatible dichotomic qubit measurements, arXiv version one.",
+        "revision": "a6c0427fc2fd4c14ee1ae2f82beece0abf69b1f9",
+        "sha256": "06e1e63496f984c1afb9b0972f56466705bd06961ade02035a0264f82fc440e0"
+      },
+      "state": "ready",
+      "target_digest": "44dce63a08bf1fff0e0acd0bc3d9639fa64faa568b0ab7aa1c2608598037a1e6"
     }
   }
 }
