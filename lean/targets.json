@@ -9,5 +9,34 @@
   "harness_revision": "2013bfc6f06d0a547d796402183209880f496026",
   "repository": "lean4human/L4H-20261227-143117-4AD0-SharpElliptopeContractionIntoTheCutPolytopeThroughSix",
   "schema": "mathesis.paper-targets.v1",
-  "targets": {}
+  "targets": {
+    "proposition": {
+      "kind": "written-result",
+      "state": "preparing",
+      "target_digest": "44dce63a08bf1fff0e0acd0bc3d9639fa64faa568b0ab7aa1c2608598037a1e6",
+      "source": {
+        "revision": "a6c0427fc2fd4c14ee1ae2f82beece0abf69b1f9",
+        "path": "README.md",
+        "sha256": "06e1e63496f984c1afb9b0972f56466705bd06961ade02035a0264f82fc440e0",
+        "authors": [
+          "Ion Nechita",
+          "Monique Laurent"
+        ],
+        "locator": "Section 5, Lemma 5.2, cut contraction and optimal factors, page 17",
+        "prior_credit": "Ion Nechita and Monique Laurent, December 2026 preprint on the most incompatible dichotomic qubit measurements, arXiv version one."
+      },
+      "reading": {
+        "en": {
+          "statement": "For $3\\le g\\le 6$, $(I+2X)/3$ belongs to the cut polytope for every $X$ in the elliptope of size $g$. Any universal contraction coefficient towards $X$ on the rank-two restriction is at most $2/3$.",
+          "title": "Sharp elliptope contraction into the cut polytope through six settings",
+          "value": "This proves a sharp containment of two convex bodies and supplies the certificate used in the analysis of the six settings."
+        },
+        "zh": {
+          "statement": "对 $3\\le g\\le 6$，相应椭圆体中每个 $X$ 都满足 $(I+2X)/3$ 属于割多面体。即使将论域限制为秩至多二，沿 $X$ 方向的通用收缩系数也至多为 $2/3$。",
+          "title": "至六设置的椭圆体至割多面体最优收缩",
+          "value": "给出两个凸体间的最优包含系数，并为六设置的上界提供可检验的证书。"
+        }
+      }
+    }
+  }
 }
